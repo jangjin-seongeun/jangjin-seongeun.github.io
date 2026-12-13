@@ -1,1 +1,0 @@
-# jangjin-seongeun.github.io
